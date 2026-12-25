@@ -50,11 +50,19 @@ python gui.py
 
 📁 Project Files
 app.py — Streamlit web application.
+
 gui.py — Original Tkinter desktop interface.
+
 board.py — Sudoku board rules and validation.
+
 puzzles.py — Ready-made puzzles.
+
 generator.py — Puzzle generation with a unique solution.
+
 DFS_only.py — DFS with Backtracking.
+
 DFS_MRV.py — DFS with the MRV heuristic.
+
 DFS_MRV_FC.py — DFS with MRV and Forward Checking.
+
 main.py — Terminal tests and algorithm comparison.
