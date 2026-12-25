@@ -49,6 +49,7 @@ python gui.py
 ```
 
 📁 Project Files
+
 app.py — Streamlit web application.
 
 gui.py — Original Tkinter desktop interface.
