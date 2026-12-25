@@ -49,6 +49,9 @@ st.markdown(
     [data-testid="stMetricValue"] {{
         color: #15945d !important;
     }}
+    [data-testid="stAlert"] p {{
+    color: inherit !important;
+}}
     </style>
     """,
     unsafe_allow_html=True,
